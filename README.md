@@ -16,12 +16,12 @@ Quiz App is a simple **Flutter** application that allows users to answer interac
 - Question screen with multiple options.
 
 <p align="center">
-  <img src="screenshots/UI_1.jpg" alt="Result Screen" width="300" height="200"/>
+  <img src="screenshots/UI_1.jpg" alt="Result Screen" width="300" />
 </p>
 
 - Final score screen displaying total points.
 <p align="center">
-  <img src="screenshots/UI_2.jpg" alt="Question Screen" width="300" height="200"/>
+  <img src="screenshots/UI_2.jpg" alt="Question Screen" width="300" />
 </p>
 
 ---

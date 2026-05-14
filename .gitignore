@@ -1,0 +1,35 @@
+# Flutter/Dart specific ignores
+
+# Build outputs
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+pubspec.lock
+
+# Dart tool cache
+.dart_tool/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Android specific
+android/app/debug
+android/app/profile
+android/app/release
+
+# iOS specific
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Pods/
+ios/.symlinks/
+ios/DerivedData/
+ios/.generated/
+
+# Misc
+*.log
